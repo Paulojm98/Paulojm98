@@ -1,5 +1,5 @@
-## Hi there 👋
-
+## Hola mi nombre es Paulo 👋
+### Soy Ingeniero de Telecomunicaciones. Me interesa el mundo de la Inteligencia Artificial y el Internet de las Cosas.
 <!--
 **Paulojm98/Paulojm98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
